@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Generated scan reports (preserve folder via .gitkeep)
+reports/*
+!reports/.gitkeep
+
+# Environment & secrets
+.env
+.env.*
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
